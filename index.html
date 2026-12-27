@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="INFINITY HUB — sua plataforma digital em um só lugar.">
+  <title>INFINITY HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="INFINITY HUB início">
+        <span class="brand-mark">∞</span>
+        <span>INFINITY<span class="brand-light">HUB</span></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Navegação principal">
+        <button class="nav-item active" data-view="overview"><span>◫</span> Visão geral</button>
+        <button class="nav-item" data-view="ai"><span>✧</span> AI Center</button>
+        <button class="nav-item" data-view="social"><span>◎</span> Social Hub</button>
+        <button class="nav-item" data-view="games"><span>⌘</span> Games</button>
+        <button class="nav-item" data-view="marketplace"><span>◇</span> Marketplace</button>
+        <button class="nav-item" data-view="tools"><span>⚙</span> Tools</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-view="analytics"><span>▥</span> Analytics</button>
+        <button class="nav-item" data-view="settings"><span>☷</span> Configurações</button>
+        <div class="profile-mini">
+          <div class="avatar">IH</div>
+          <div><strong>Visitante</strong><small>Conta não conectada</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="currentSection">Visão geral</strong></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">Ambiente inicial</span><button class="top-avatar" aria-label="Perfil">IH</button></div>
+      </header>
+
+      <section class="page active" id="view-overview">
+        <div class="welcome-row">
+          <div><p class="eyebrow">SEU UNIVERSO DIGITAL</p><h1>Bem-vindo ao <span>INFINITY HUB</span></h1><p class="muted">Tudo o que você precisa para criar, conectar e evoluir.</p></div>
+          <div class="date-chip"><span class="status-dot"></span> Plataforma em construção</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-copy"><span class="pill">INFINITY HUB · CENTRAL</span><h2>Um universo.<br><span>Possibilidades infinitas.</span></h2><p>Seu espaço para inteligência artificial, comunidade, jogos, ferramentas e negócios digitais.</p><button class="primary-button" data-go="ai">Explorar plataforma <span>↗</span></button></div>
+          <div class="orb-wrap"><div class="orb"><div class="orb-core">∞</div></div><span class="orbit-label label-one">CREATE</span><span class="orbit-label label-two">CONNECT</span><span class="orbit-label label-three">GROW</span></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">CENTRAL DE MÓDULOS</p><h2>Seu hub de possibilidades</h2></div><span class="muted small">Módulos iniciais</span></div>
+        <div class="module-grid">
+          <button class="module-card" data-go="ai"><span class="module-icon cyan">✧</span><span class="module-title">AI Center</span><span class="module-desc">Central de inteligência artificial</span><span class="module-arrow">↗</span></button>
+          <button class="module-card" data-go="social"><span class="module-icon violet">◎</span><span class="module-title">Social Hub</span><span class="module-desc">Conecte-se com sua comunidade</span><span class="module-arrow">↗</span></button>
+          <button class="module-card" data-go="games"><span class="module-icon blue">⌘</span><span class="module-title">Games</span><span class="module-desc">Jogos e experiências interativas</span><span class="module-arrow">↗</span></button>
+          <button class="module-card" data-go="marketplace"><span class="module-icon green">◇</span><span class="module-title">Marketplace</span><span class="module-desc">Produtos e negócios digitais</span><span class="module-arrow">↗</span></button>
+          <button class="module-card" data-go="tools"><span class="module-icon orange">⚙</span><span class="module-title">Tools</span><span class="module-desc">Ferramentas para seu dia a dia</span><span class="module-arrow">↗</span></button>
+          <button class="module-card" data-go="analytics"><span class="module-icon pink">▥</span><span class="module-title">Analytics</span><span class="module-desc">Acompanhe seus resultados</span><span class="module-arrow">↗</span></button>
+        </div>
+        <div class="notice"><span>ⓘ</span><div><strong>Próxima etapa: contas seguras.</strong><p>O visual inicial está pronto. Login real, perfis e dados sincronizados serão conectados ao Supabase antes de liberar o acesso aos recursos.</p></div></div>
+      </section>
+
+      <section class="page" id="view-placeholder">
+        <div class="placeholder-card"><div class="placeholder-symbol">✧</div><p class="eyebrow">MÓDULO INFINITY HUB</p><h1 id="placeholderTitle">AI Center</h1><p id="placeholderDescription">Este módulo será desenvolvido na próxima etapa.</p><span class="pill">EM DESENVOLVIMENTO</span><button class="secondary-button" data-go="overview">Voltar à visão geral</button></div>
+      </section>
+      <footer class="footer"><span>© 2026 INFINITY HUB</span><span>Construído para ir além <b>∞</b></span></footer>
+    </main>
+  </div>
+</body>
+</html>
