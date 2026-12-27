@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080b14">
   <meta name="description" content="INFINITY HUB — sua plataforma digital em um só lugar.">
   <title>INFINITY HUB</title>
@@ -13,14 +13,10 @@
   <script src="assets/js/app.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#" aria-label="INFINITY HUB início">
-        <span class="brand-mark">∞</span>
-        <span>INFINITY<span class="brand-light">HUB</span></span>
-      </a>
+      <a class="brand" href="#" data-go="overview"><span class="brand-mark">∞</span><span>INFINITY<span class="brand-light">HUB</span></span></a>
       <div class="workspace-label">WORKSPACE</div>
       <nav class="nav-list" aria-label="Navegação principal">
         <button class="nav-item active" data-view="overview"><span>◫</span> Visão geral</button>
@@ -33,46 +29,72 @@
       <div class="sidebar-bottom">
         <button class="nav-item" data-view="analytics"><span>▥</span> Analytics</button>
         <button class="nav-item" data-view="settings"><span>☷</span> Configurações</button>
-        <div class="profile-mini">
-          <div class="avatar">IH</div>
-          <div><strong>Visitante</strong><small>Conta não conectada</small></div>
-        </div>
+        <div class="profile-mini"><div class="avatar">IH</div><div><strong>Visitante</strong><small>Conta não conectada</small></div></div>
       </div>
     </aside>
-
     <main class="main-content">
       <header class="topbar">
         <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
         <div class="breadcrumb">Workspace <span>/</span> <strong id="currentSection">Visão geral</strong></div>
-        <div class="top-actions"><span class="status-dot"></span><span class="status-text">Ambiente inicial</span><button class="top-avatar" aria-label="Perfil">IH</button></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">Prévia da plataforma</span><button class="top-avatar" aria-label="Perfil">IH</button></div>
       </header>
+      <div class="page-container">
+        <section class="page active" id="view-overview">
+          <div class="welcome-row"><div><p class="eyebrow">SEU UNIVERSO DIGITAL</p><h1>Bem-vindo ao <span>INFINITY HUB</span></h1><p class="muted">Tudo o que você precisa para criar, conectar e evoluir.</p></div><div class="date-chip"><span class="status-dot"></span> Workspace inicial</div></div>
+          <div class="hero-card"><div class="hero-copy"><span class="pill">INFINITY HUB · CENTRAL</span><h2>Um universo.<br><span>Possibilidades infinitas.</span></h2><p>Inteligência artificial, comunidade, jogos, ferramentas e negócios digitais em um só lugar.</p><button class="primary-button" data-go="ai">Abrir AI Center <span>↗</span></button></div><div class="orb-wrap"><div class="orb"><div class="orb-core">∞</div></div><span class="orbit-label label-one">CREATE</span><span class="orbit-label label-two">CONNECT</span><span class="orbit-label label-three">GROW</span></div></div>
+          <div class="section-heading"><div><p class="eyebrow">CENTRAL DE MÓDULOS</p><h2>Explore sua plataforma</h2></div><span class="muted small">7 áreas disponíveis</span></div>
+          <div class="module-grid">
+            <button class="module-card" data-go="ai"><span class="module-icon cyan">✧</span><span class="module-title">AI Center</span><span class="module-desc">Converse com seu assistente de IA</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="social"><span class="module-icon violet">◎</span><span class="module-title">Social Hub</span><span class="module-desc">Publicações e comunidade</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="games"><span class="module-icon blue">⌘</span><span class="module-title">Games</span><span class="module-desc">Área de jogos e diversão</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="marketplace"><span class="module-icon green">◇</span><span class="module-title">Marketplace</span><span class="module-desc">Vitrine de produtos digitais</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="tools"><span class="module-icon orange">⚙</span><span class="module-title">Tools</span><span class="module-desc">Utilitários para produtividade</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="analytics"><span class="module-icon pink">▥</span><span class="module-title">Analytics</span><span class="module-desc">Visão geral de atividades</span><span class="module-arrow">↗</span></button>
+          </div>
+          <div class="notice"><span>ⓘ</span><div><strong>Prévia funcional da interface</strong><p>As telas e interações locais estão disponíveis. Login, banco de dados, pagamentos e serviços externos precisam ser conectados antes do uso real.</p></div></div>
+        </section>
 
-      <section class="page active" id="view-overview">
-        <div class="welcome-row">
-          <div><p class="eyebrow">SEU UNIVERSO DIGITAL</p><h1>Bem-vindo ao <span>INFINITY HUB</span></h1><p class="muted">Tudo o que você precisa para criar, conectar e evoluir.</p></div>
-          <div class="date-chip"><span class="status-dot"></span> Plataforma em construção</div>
-        </div>
-        <div class="hero-card">
-          <div class="hero-copy"><span class="pill">INFINITY HUB · CENTRAL</span><h2>Um universo.<br><span>Possibilidades infinitas.</span></h2><p>Seu espaço para inteligência artificial, comunidade, jogos, ferramentas e negócios digitais.</p><button class="primary-button" data-go="ai">Explorar plataforma <span>↗</span></button></div>
-          <div class="orb-wrap"><div class="orb"><div class="orb-core">∞</div></div><span class="orbit-label label-one">CREATE</span><span class="orbit-label label-two">CONNECT</span><span class="orbit-label label-three">GROW</span></div>
-        </div>
-        <div class="section-heading"><div><p class="eyebrow">CENTRAL DE MÓDULOS</p><h2>Seu hub de possibilidades</h2></div><span class="muted small">Módulos iniciais</span></div>
-        <div class="module-grid">
-          <button class="module-card" data-go="ai"><span class="module-icon cyan">✧</span><span class="module-title">AI Center</span><span class="module-desc">Central de inteligência artificial</span><span class="module-arrow">↗</span></button>
-          <button class="module-card" data-go="social"><span class="module-icon violet">◎</span><span class="module-title">Social Hub</span><span class="module-desc">Conecte-se com sua comunidade</span><span class="module-arrow">↗</span></button>
-          <button class="module-card" data-go="games"><span class="module-icon blue">⌘</span><span class="module-title">Games</span><span class="module-desc">Jogos e experiências interativas</span><span class="module-arrow">↗</span></button>
-          <button class="module-card" data-go="marketplace"><span class="module-icon green">◇</span><span class="module-title">Marketplace</span><span class="module-desc">Produtos e negócios digitais</span><span class="module-arrow">↗</span></button>
-          <button class="module-card" data-go="tools"><span class="module-icon orange">⚙</span><span class="module-title">Tools</span><span class="module-desc">Ferramentas para seu dia a dia</span><span class="module-arrow">↗</span></button>
-          <button class="module-card" data-go="analytics"><span class="module-icon pink">▥</span><span class="module-title">Analytics</span><span class="module-desc">Acompanhe seus resultados</span><span class="module-arrow">↗</span></button>
-        </div>
-        <div class="notice"><span>ⓘ</span><div><strong>Próxima etapa: contas seguras.</strong><p>O visual inicial está pronto. Login real, perfis e dados sincronizados serão conectados ao Supabase antes de liberar o acesso aos recursos.</p></div></div>
-      </section>
+        <section class="page" id="view-ai">
+          <div class="page-heading"><div><p class="eyebrow">INTELIGÊNCIA ARTIFICIAL</p><h1>AI <span>Center</span></h1><p class="muted">Seu espaço de conversa e produtividade.</p></div><span class="pill">CHAT</span></div>
+          <div class="chat-layout">
+            <aside class="chat-sidebar"><button class="primary-button full" id="newChat">＋ Nova conversa</button><p class="eyebrow">CONVERSAS RECENTES</p><div id="chatHistory" class="chat-history"><div class="history-empty">Suas conversas aparecerão aqui.</div></div></aside>
+            <div class="chat-panel"><div class="chat-top"><div class="assistant-avatar">✧</div><div><strong>Infinity AI</strong><small><span class="status-dot"></span> Interface pronta · IA não conectada</small></div></div><div class="chat-messages" id="chatMessages"><div class="welcome-message"><div class="welcome-spark">✧</div><h2>Como posso ajudar?</h2><p>Escreva uma mensagem para começar uma conversa.</p><div class="suggestions"><button data-prompt="Me ajude a criar um projeto">Criar um projeto</button><button data-prompt="Explique um assunto de forma simples">Aprender algo novo</button><button data-prompt="Me ajude a organizar minhas tarefas">Organizar tarefas</button></div></div></div><form class="chat-composer" id="chatForm"><textarea id="chatInput" rows="1" placeholder="Envie uma mensagem..." aria-label="Sua mensagem"></textarea><button class="send-button" type="submit" aria-label="Enviar mensagem">↑</button><div class="composer-note">A conexão com o serviço de IA ainda precisa ser configurada. Não envie informações pessoais ou senhas.</div></form></div>
+          </div>
+        </section>
 
-      <section class="page" id="view-placeholder">
-        <div class="placeholder-card"><div class="placeholder-symbol">✧</div><p class="eyebrow">MÓDULO INFINITY HUB</p><h1 id="placeholderTitle">AI Center</h1><p id="placeholderDescription">Este módulo será desenvolvido na próxima etapa.</p><span class="pill">EM DESENVOLVIMENTO</span><button class="secondary-button" data-go="overview">Voltar à visão geral</button></div>
-      </section>
+        <section class="page" id="view-social">
+          <div class="page-heading"><div><p class="eyebrow">COMUNIDADE</p><h1>Social <span>Hub</span></h1><p class="muted">Um espaço para compartilhar ideias.</p></div><span class="pill">COMUNIDADE</span></div>
+          <div class="content-grid"><div class="panel"><h2>Criar publicação</h2><form id="postForm"><textarea id="postText" rows="4" placeholder="O que você gostaria de compartilhar?"></textarea><div class="form-actions"><span class="muted small">Publicação local nesta prévia</span><button class="primary-button" type="submit">Publicar</button></div></form></div><div class="panel"><div class="panel-title"><h2>Feed da comunidade</h2><span class="pill">RECENTE</span></div><div id="socialFeed" class="feed"><div class="empty-state">Ainda não há publicações. Escreva a primeira acima.</div></div></div></div>
+        </section>
+
+        <section class="page" id="view-games">
+          <div class="page-heading"><div><p class="eyebrow">ENTRETENIMENTO</p><h1>Game <span>Zone</span></h1><p class="muted">Sua central de experiências e jogos.</p></div><span class="pill">ARCADE</span></div>
+          <div class="feature-grid"><article class="feature-card game-feature"><div class="feature-art">▦</div><p class="eyebrow">PUZZLE</p><h2>Desafios de lógica</h2><p class="muted">Prepare-se para testar suas habilidades.</p><span class="soft-label">Em breve: jogos conectados</span></article><article class="feature-card"><div class="feature-art violet-art">♜</div><p class="eyebrow">MULTIPLAYER</p><h2>Jogue com amigos</h2><p class="muted">Salas online e partidas compartilhadas.</p><span class="soft-label">Requer implementação online</span></article></div>
+        </section>
+
+        <section class="page" id="view-marketplace">
+          <div class="page-heading"><div><p class="eyebrow">NEGÓCIOS DIGITAIS</p><h1>Market<span>place</span></h1><p class="muted">Descubra e organize produtos digitais.</p></div><span class="pill">VITRINE</span></div>
+          <div class="panel"><div class="panel-title"><div><h2>Vitrine de produtos</h2><p class="muted">Produtos aparecerão aqui quando forem cadastrados.</p></div><button class="secondary-button compact" id="sellerInfo">Como vender?</button></div><div class="empty-state large-empty"><div class="empty-icon">◇</div><strong>Nenhum produto cadastrado</strong><p>O catálogo e o checkout precisam de cadastro seguro e integração de pagamentos.</p></div></div>
+        </section>
+
+        <section class="page" id="view-tools">
+          <div class="page-heading"><div><p class="eyebrow">PRODUTIVIDADE</p><h1>Digital <span>Tools</span></h1><p class="muted">Pequenos utilitários disponíveis nesta versão.</p></div><span class="pill">UTILITÁRIOS</span></div>
+          <div class="tool-grid"><div class="panel tool-card"><div class="module-icon cyan">⌁</div><h2>Bloco de notas</h2><p class="muted">Anote algo rapidamente neste navegador.</p><textarea id="quickNote" rows="5" placeholder="Digite suas anotações..."></textarea><span class="soft-label" id="noteStatus">Anotação somente nesta sessão</span></div><div class="panel tool-card"><div class="module-icon violet">⌗</div><h2>Contador de texto</h2><p class="muted">Conte palavras e caracteres.</p><textarea id="countText" rows="5" placeholder="Cole ou digite seu texto..."></textarea><div class="counter-row"><span><strong id="wordCount">0</strong> palavras</span><span><strong id="charCount">0</strong> caracteres</span></div></div></div>
+        </section>
+
+        <section class="page" id="view-analytics">
+          <div class="page-heading"><div><p class="eyebrow">DESEMPENHO</p><h1>Analy<span>tics</span></h1><p class="muted">Resumo da atividade desta prévia.</p></div><span class="pill">VISÃO GERAL</span></div>
+          <div class="stats-grid"><div class="stat-card"><span class="muted">Módulos disponíveis</span><strong>7</strong><small>Áreas da plataforma</small></div><div class="stat-card"><span class="muted">Mensagens nesta sessão</span><strong id="messageStat">0</strong><small>Somente neste navegador</small></div><div class="stat-card"><span class="muted">Publicações nesta sessão</span><strong id="postStat">0</strong><small>Somente nesta prévia</small></div></div><div class="panel"><h2>Sobre estes indicadores</h2><p class="muted">Os números acima são locais e temporários. Estatísticas reais por usuário exigem autenticação e armazenamento em banco de dados.</p></div>
+        </section>
+
+        <section class="page" id="view-settings">
+          <div class="page-heading"><div><p class="eyebrow">PREFERÊNCIAS</p><h1>Configu<span>rações</span></h1><p class="muted">Personalize a aparência desta interface.</p></div><span class="pill">WORKSPACE</span></div>
+          <div class="panel settings-panel"><div class="setting-row"><div><strong>Tema escuro</strong><p class="muted">Aparência padrão da INFINITY HUB.</p></div><span class="soft-label">Ativado</span></div><div class="setting-row"><div><strong>Conta e segurança</strong><p class="muted">Login e gerenciamento de perfil serão adicionados com autenticação.</p></div><span class="soft-label">Integração pendente</span></div><div class="setting-row"><div><strong>Sincronização</strong><p class="muted">Seus dados ainda não são sincronizados entre dispositivos.</p></div><span class="soft-label">Não conectada</span></div></div>
+        </section>
+      </div>
       <footer class="footer"><span>© 2026 INFINITY HUB</span><span>Construído para ir além <b>∞</b></span></footer>
     </main>
   </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
